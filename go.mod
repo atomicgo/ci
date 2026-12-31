@@ -1,8 +1,6 @@
 module github.com/atomicgo/ci
 
-go 1.21
-
-toolchain go1.21.3
+go 1.25.0
 
 require github.com/pterm/pterm v0.12.69
 
@@ -18,5 +16,5 @@ require (
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	golang.org/x/sys v0.11.0 // indirect
 	golang.org/x/term v0.11.0 // indirect
-	golang.org/x/text v0.12.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
